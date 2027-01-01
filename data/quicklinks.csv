@@ -13,6 +13,7 @@ myApron,https://preauthen-us.azurewebsites.net,RDC
 myFreight,https://webapps.homedepot.com/StoreAppLauncher?appPath=StoreInventory&port=12030,
 Optimus,https://optimus.apps.homedepot.com,RDC
 Order Up,https://orders.apps.homedepot.com,
+OurSafety,https://hdoursafety.com/login,RDC
 Partner Profile,https://supplierhub.homedepot.com/,
 ROPE,https://rope.apps.homedepot.com,RDC
 ROPE Reporting,https://rope-client.service.homedepot.com/reporting?siteNumber={DC},RDC
